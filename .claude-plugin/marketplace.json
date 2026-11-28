@@ -1,0 +1,21 @@
+{
+  "name": "pro-craft",
+  "description": "Discipline, design, backend, security and future-proofing standards for AI-assisted software work.",
+  "owner": { "name": "ozcelikcode", "url": "https://github.com/ozcelikcode" },
+  "plugins": [
+    {
+      "name": "pro-craft",
+      "source": "./plugins/pro-craft",
+      "description": "Skills, review agents and a secret-guard hook for disciplined, well-designed, secure work.",
+      "category": "development",
+      "tags": ["workflow", "design", "backend", "security", "quality"]
+    },
+    {
+      "name": "pro-craft-mcp",
+      "source": "./plugins/pro-craft-mcp",
+      "description": "Optional MCP servers: Playwright for browser verification, Context7 for current library docs.",
+      "category": "development",
+      "tags": ["mcp", "browser", "docs"]
+    }
+  ]
+}

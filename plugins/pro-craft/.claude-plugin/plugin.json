@@ -1,0 +1,8 @@
+{
+  "name": "pro-craft",
+  "version": "0.1.0",
+  "description": "Disciplined workflow, distinctive interface design, solid backends, security by default and future-proof decisions for AI-assisted software work.",
+  "author": { "name": "ozcelikcode", "url": "https://github.com/ozcelikcode" },
+  "license": "MIT",
+  "keywords": ["workflow", "design", "frontend", "backend", "security", "owasp", "adr", "agents"]
+}

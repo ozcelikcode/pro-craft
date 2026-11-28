@@ -1,0 +1,8 @@
+{
+  "name": "pro-craft-mcp",
+  "version": "0.1.0",
+  "description": "Optional MCP servers for the pro-craft workflow: Playwright (see and test the running UI) and Context7 (current library docs). Needs Node.js with npx.",
+  "author": { "name": "ozcelikcode", "url": "https://github.com/ozcelikcode" },
+  "license": "MIT",
+  "keywords": ["mcp", "playwright", "context7", "browser", "documentation"]
+}
